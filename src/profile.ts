@@ -1,4 +1,4 @@
-export type ProjectGlyph = 'tui' | 'color' | 'portrait' | 'school' | 'gold'
+export type ProjectGlyph = 'tui' | 'color' | 'portrait' | 'school' | 'gold' | 'globe'
 
 export interface PersonalProject {
   title: string
@@ -65,15 +65,26 @@ export const PROFILE: Profile = {
   ],
   personal: [
     {
-      title: 'ServerTUI',
-      kind: 'Open source · Solo',
+      title: 'Kan.fyi',
+      kind: 'Side product · Solo',
       year: '2026',
-      desc: 'A terminal UI for managing local servers — Docker, Ollama, cron, and apps in one place. Deploys apps, manages env, and speaks MCP. Python, scratching my own itch.',
-      tags: ['Python', 'TUI', 'OSS'],
-      link: 'github.com/ifarobi/servertui',
-      url: 'https://github.com/ifarobi/servertui',
+      desc: 'Static-site hosting — ship a folder, get a live site at <id>.onkan.app. Go and SQLite behind nginx, fronted by Cloudflare. Small, fast, and mine to run.',
+      tags: ['Go', 'SQLite', 'Hosting'],
+      link: 'kan.fyi',
+      url: 'https://kan.fyi',
       status: 'live',
-      glyph: 'tui',
+      glyph: 'globe',
+    },
+    {
+      title: 'Coloring Cafe',
+      kind: 'Side product · Solo',
+      year: '2026',
+      desc: 'Turn any photo into a coloring page — or generate a whole book. Upload, share, remix, download. Public gallery; AI image generation under the hood.',
+      tags: ['Next.js', 'Convex', 'AI'],
+      link: 'coloring.cafe',
+      url: 'https://coloring.cafe/',
+      status: 'live',
+      glyph: 'color',
     },
     {
       title: 'Pemantau Harga Emas',
@@ -87,15 +98,15 @@ export const PROFILE: Profile = {
       glyph: 'gold',
     },
     {
-      title: 'Coloring Cafe',
-      kind: 'Side product · Solo',
+      title: 'ServerTUI',
+      kind: 'Open source · Solo',
       year: '2026',
-      desc: 'Turn any photo into a coloring page — or generate a whole book. Upload, share, remix, download. Public gallery; AI image generation under the hood.',
-      tags: ['Next.js', 'Convex', 'AI'],
-      link: 'coloring.cafe',
-      url: 'https://coloring.cafe/',
+      desc: 'A terminal UI for managing local servers — Docker, Ollama, cron, and apps in one place. Deploys apps, manages env, and speaks MCP. Python, scratching my own itch.',
+      tags: ['Python', 'TUI', 'OSS'],
+      link: 'github.com/ifarobi/servertui',
+      url: 'https://github.com/ifarobi/servertui',
       status: 'live',
-      glyph: 'color',
+      glyph: 'tui',
     },
     {
       title: 'Wong Library',

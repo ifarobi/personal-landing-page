@@ -48,6 +48,17 @@ function ProjectGlyphSvg({ kind }: { kind: ProjectGlyph }) {
       </svg>
     )
   }
+  if (kind === 'globe') {
+    return (
+      <svg viewBox="0 0 16 16" width="44" height="44" shapeRendering="crispEdges">
+        <path
+          fill="currentColor"
+          d="M6 2h4v1H6zM4 3h2v1H4zM10 3h2v1h-2zM3 4h1v2H3zM12 4h1v2h-1zM2 6h1v4H2zM13 6h1v4h-1zM3 10h1v2H3zM12 10h1v2h-1zM4 12h2v1H4zM10 12h2v1h-2zM6 13h4v1H6z"
+        />
+        <path fill="currentColor" d="M3 7h10v1H3zM7 3h2v1H7zM6 4h1v8H6zM9 4h1v8H9zM7 12h2v1H7z" opacity=".55" />
+      </svg>
+    )
+  }
   if (kind === 'portrait') {
     return (
       <svg viewBox="0 0 16 16" width="44" height="44" shapeRendering="crispEdges">
